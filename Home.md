@@ -13,12 +13,12 @@
 4. API Method
 
 - Create/Add(POST): create new product
+ POST http://localhost:9090/api/v1/products
 
 ![post1](https://user-images.githubusercontent.com/53421417/85844849-57b00e80-b7de-11ea-9afb-bf4387c5cd76.JPG)
 
 ![getdb3](https://user-images.githubusercontent.com/53421417/85844844-55e64b00-b7de-11ea-967a-7370e97fe42e.JPG)
 
- POST http://localhost:9090/api/v1/products
 
 
 
