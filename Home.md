@@ -20,24 +20,36 @@
 
  POST http://localhost:9090/api/v1/products
 
+
+
 - Retrieve/Get (GET):
  Get full list of products: http://localhost: 9090/api/v1/products
 
+![get4full](https://user-images.githubusercontent.com/53421417/85844842-554db480-b7de-11ea-8963-2e8cfd58926e.JPG)
 
  Get details of products with id=N: http://localhost:8080/api/v1/products/{id}
 
+![get6](https://user-images.githubusercontent.com/53421417/85844843-55e64b00-b7de-11ea-890c-ac0139344ba0.JPG)
 
  Fetch all products of a category:
 http://localhost:9090/api/v1/products/category/{category}
+
+![cate](https://user-images.githubusercontent.com/53421417/85844832-541c8780-b7de-11ea-81ab-eaf488309ec0.JPG)
 
 
 - Update (PUT): modify values of product with id=N
  PUT http://localhost: 9090/api/v1/products/{id}
 
+![put](https://user-images.githubusercontent.com/53421417/85844850-57b00e80-b7de-11ea-832f-883d0148f6f0.JPG)
 
 - Delete (DELETE): delete product with id=N
  DELETE http://localhost:9090/api/v1/products/{id}
 
+![delete1](https://user-images.githubusercontent.com/53421417/85844836-54b51e00-b7de-11ea-8621-50aa41cbec17.JPG)
+![delete2](https://user-images.githubusercontent.com/53421417/85844838-54b51e00-b7de-11ea-9748-9853634b37b7.JPG)
 
 Spring Boot의 actuator를 활용하여 Products REST API에 대한 URL Mapping 정보를 캡
 쳐해서 보여라.
+
+![mapp1](https://user-images.githubusercontent.com/53421417/85844847-567ee180-b7de-11ea-8879-8ff041cceff0.JPG)
+![mapp2](https://user-images.githubusercontent.com/53421417/85844848-57177800-b7de-11ea-8414-d701c15fb9cd.JPG)
